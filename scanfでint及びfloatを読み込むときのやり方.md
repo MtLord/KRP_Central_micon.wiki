@@ -5,10 +5,15 @@
   `char str[8];//scanfの返り値が入る`
 
   ``while (1)
+
   {
+
     /* USER CODE END WHILE */
+
 	  scanf( "%s",str );
+
 	 sscanf(str,"%f",&a);
-	  printf( "\r\n input a = %f\r\n", a );
+
     /* USER CODE BEGIN 3 */
+
   }``
