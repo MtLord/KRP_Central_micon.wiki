@@ -7,4 +7,4 @@
 |loca.*|SetEncoderModef(float x_of_y,float y_of_x)|float|機体中心からのズレを設定する<br>x_of_y:YエンコーダのX方向のズレ<br>y_of_x:XエンコーダのY方向のズレ|m| |
 |loca.*| SetDiameter(float d)|float|接地エンコーダの直径を設定|m|デフォルト:0.048 |
 |loca.*| SetEncPulse(unsigned short p)|float|エンコーダの1回転あたりのパルス数を設定する|| デフォルト:2048|
-|loca.*|void EncoderDire(short x_dir,short y_dir)|float|接地エンコーダの回転方向の定義<br>正回転:1 逆回転:-1|m| |
+|loca.*|void EncoderDire(short x_dir,short y_dir)|float|接地エンコーダの回転方向の定義<br>正回転:1 逆回転:-1|| |
