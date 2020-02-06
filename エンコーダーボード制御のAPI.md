@@ -4,7 +4,7 @@
 |loca.*|GetY()|float|機体の現在のY座標を返す。|m| |
 |loca.*|GetYaw()|float|機体の現在のyaw角度を返す。|rad|反時計が正 |
 |loca.*|SetIntialPosition(float x,float y)|float|機体のフィールド上の初期位置を設定する|m| |
-|loca.*|SetEncoderModef(float x_of_y,float y_of_x)|float|機体中心からのズレを設定する<br>x_of_y:YエンコーダのX方向のズレ<br>y_of_x:XエンコーダのY方向のズレ|m| |
+|loca.*|SetEncoderModef(float x_of_y,float y_of_x)|float|機体中心からのズレを設定する<br>x_of_y:YエンコーダのX方向のズレ<br>y_of_x:XエンコーダのY方向のズレ|m|機体回転の際のズレを修正してくれる |
 |loca.*| SetDiameter(float d)|float|接地エンコーダの直径を設定|m|デフォルト:0.048 |
 |loca.*| SetEncPulse(unsigned short p)|float|エンコーダの1回転あたりのパルス数を設定する|| デフォルト:2048|
 |loca.*|void EncoderDire(short x_dir,short y_dir)|float|接地エンコーダの回転方向の定義<br>正回転:1 逆回転:-1|| |
