@@ -1,4 +1,3 @@
-このボードのSet命令は必ずwile(1)ループの前で呼び出すこと<br>
 |インスタンス|   関数名   | 型 |    説明    | 単位|備考|
 |----|----|----|----|----|----|
 |loca.*|GetX()|float|機体の現在のX座標を返す。|m| デフォルトは電源投入時0|
@@ -9,3 +8,4 @@
 |loca.*| SetDiameter(float d)|float|接地エンコーダの直径を設定|m|デフォルト:0.048 |
 |loca.*| SetEncPulse(unsigned short p)|float|エンコーダの1回転あたりのパルス数を設定する|| デフォルト:2048|
 |loca.*|void EncoderDire(short x_dir,short y_dir)|float|接地エンコーダの回転方向の定義<br>正回転:1 逆回転:-1|| |
+
