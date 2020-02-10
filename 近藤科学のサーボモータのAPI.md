@@ -2,5 +2,4 @@
 
 |インスタンス|   関数名   | 型 |    説明    | 単位|備考|
 |----|----|----|----|----|----|
-|KoServo|SetAngle(uint8_t id,float angle)|　|id:ID動かしたいモータのID番号<br>angle:動いてほしい角度を設定する|deg| 中央が0度。
--135°~135°|
+|KoServo|SetAngle(uint8_t id,float angle)|　|id:ID動かしたいモータのID番号<br>angle:動いてほしい角度を設定する|deg| 中央が0度。-135°~135°|
