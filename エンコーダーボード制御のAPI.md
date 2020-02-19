@@ -9,4 +9,5 @@
 |loca| SetDiameter(float d)||接地エンコーダの直径を設定|m|デフォルト:0.048 |
 |loca| SetEncPulse(unsigned short p)||エンコーダの1回転あたりのパルス数を設定する|| デフォルト:2048|
 |loca| EncoderDire(short x_dir,short y_dir)||接地エンコーダの回転方向の定義<br>正回転:1 逆回転:-1|| |
+|encoder?|GetDistance(float d,float count)|float|エンコーダの回転距離を返す|ユーザー指定| d:回転物の直径<br>count:エンコーダの1周あたりのパルス数|
 
