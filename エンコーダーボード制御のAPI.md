@@ -10,4 +10,4 @@
 |loca| SetEncPulse(unsigned short p)||エンコーダの1回転あたりのパルス数を設定する|| デフォルト:2048|
 |loca| EncoderDire(short x_dir,short y_dir)||接地エンコーダの回転方向の定義<br>正回転:1 逆回転:-1|| |
 |encoder?|GetDistance(float d,float count)|float|エンコーダの回転距離を返す|ユーザー指定| d:回転物の直径<br>count:エンコーダの1周あたりのパルス数|
-
+|encoder1|SendReqest()|void|4つのエンコーダの現在カウントの送信要求。||必ず制御周期中で呼び出すこと|
